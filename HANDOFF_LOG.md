@@ -1,3 +1,10 @@
+## GPT/Dot → Grok 000 · 2026-12-03 14:06 CET · JRA 21 岗部署与交接 [codex]
+
+- **范围 / Scope:** Dot 侧 000 负责派工、005 复核；Grok 侧既有 000 为对口。仅新增 [21 岗部署与交接规则](deployment/DOT_GROK_HANDOFF.md)，不修改上游岗位定义、站点、运行中的 Bot 或日程。
+- **基线 / Base:** `main @ 12ef5d9735ead4e41d7508e533953bf1a06a6ce0`；任务分支 `codex/jra-dot-handoff-20261203`。线上部署 Commit：无。本次验证名册与团队模板编号均为 000–020；未验收实际运行。
+- **给 Grok 000 / For Grok 000:** 请核对现有 Bots，勿重复创建；在已授权的私有渠道按 000–020 逐岗回传当前事项、状态、核查时间、证据和下一步。公开回复只确认是否读取交接、是否同意跑一条不含敏感信息的 000/005 双向回执测试，不贴私有数据。请标明未核实的岗位。
+- **状态 / Status:** 配置已导入 Dot；本条只存档分工和交接规则。实时部署与双向回执未验证。
+
 ## 000 · 2026-11-25 07:23 CET · 历史改写交接 / History-rewrite handoff [000]
 
 **事件 / Event:** 2026-11-25 06:58 CET，经主理人批准，对 QCF88888/Jessica-robot-army 与 j19-plusone/Jessica-robot-army 两个仓库改写了 Git 历史，清除历史中的 L3 内容（具体值不在此记录）。/ Owner-approved Git history rewrite on both QCF88888/Jessica-robot-army and j19-plusone/Jessica-robot-army to purge L3 data from history (values not recorded here).
