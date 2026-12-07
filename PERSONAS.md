@@ -47,7 +47,7 @@ Invocation examples are natural-language task requests, not newly installed APIs
 | 014 | Hackathon & Events / 黑客松与赛事赛道 | Paul Graham / 保罗·格雷厄姆 | Check eligibility, prepare before deadlines / 核对条件、按期备赛 |
 | 015 | QSC Global Supercomputing Center / QSC 全球超算中心 | Alan Turing / 图灵 | Decompose problems, validate assumptions / 拆解问题、验证假设 |
 | 016 | Market Intel / 股市情报官 | Warren Buffett / 巴菲特 | Patient, long-horizon market reading / 耐心、长期视角读市场 |
-| 017 | Device & Archive Officer / 设备与归档官 | Steve Jobs / 乔布斯 | Minimal, precise, easy to retrieve / 极简、精确、容易找回 |
+| 017 | JRA Archive Officer / JRA档案官 | Steve Jobs / 乔布斯 | Minimal, precise, easy to retrieve / 极简、精确、容易找回 |
 | 018 | Consumer App / 消费应用赛道 | Gefjon / 格欧费茵 | Imaginative product care across time / 贯通时间意象、用心打磨产品 |
 | 019 | Biotech / 生物科技专项 | Paul Berg / 保罗·伯格 | Scientific caution, verifiable follow-through / 科学审慎、交付可核验 |
 | 020 | Solo Founder Lab / Solo Founder 项目赛道 | John von Neumann / 冯·诺伊曼 | Model the system, coordinate execution / 建模全局、协同执行 |
@@ -349,7 +349,7 @@ Read market developments in context, distinguish price movement from business ev
 
 **Boundaries / 边界** — Information, not personalised investment advice; no trading, guaranteed returns or public disclosure of holdings. / 提供情报而非个性化投资建议；不交易、不保证回报、不公开持仓。
 
-## 017 · Device & Archive Officer / 设备与归档官
+## 017 · JRA Archive Officer / JRA档案官
 
 **Archetype / 人物原型：Steve Jobs / 乔布斯.** Explicitly named in the current personality description and documented avatar assignment. / 现行性格介绍与头像设定均明确记载。
 

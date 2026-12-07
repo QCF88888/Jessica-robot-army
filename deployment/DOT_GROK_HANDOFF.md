@@ -23,7 +23,7 @@ Source roster: [`roster.json`](../roster.json) at [`12ef5d9`](https://github.com
 | 014 | Track Bot – Hackathon & Events / 黑客松与赛事活动赛道 Bot | 筛选赛事与报名截止时间 / Check event eligibility and deadlines |
 | 015 | Track Bot – QSC Global Supercomputing Center (HPC Infrastructure) / QSC 全球超算中心（算力基础设施）赛道 Bot | 核对算力需求与供应选项 / Review compute requirements and public options |
 | 016 | Market Intel / 股市情报官 | 汇总市场信息与原始出处，不交易 / Verify market information, no trades |
-| 017 | Device & Archive Officer / 设备与归档官 | 归档、校验及版本追溯 / Archive and verify versions |
+| 017 | JRA Archive Officer / JRA档案官 | 归档、校验及版本追溯 / Archive and verify versions |
 | 018 | Track Bot – Consumer App / 消费应用赛道 Bot | 核对消费产品体验和匹配流程 / Review consumer product experience |
 | 019 | Track Bot – Biotech / 生物科技专项 Bot | 跟踪公开生物科技研究与合规 / Review public biotech research and governance |
 | 020 | Track Bot – Solo Founder Lab / Solo Founder 项目 Bot | 整理创业工作台、简报和验收状态 / Review solo-founder workbench and release checks |

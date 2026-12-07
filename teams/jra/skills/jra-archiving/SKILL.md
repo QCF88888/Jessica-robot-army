@@ -5,7 +5,7 @@ description: File every JRA deliverable by project/type/date with English filena
 
 # Archiving / 归档
 
-Source: [`workflows/archiving.md`](../../../../workflows/archiving.md). Owner: 017 (Device & Archive Officer).
+Source: [`workflows/archiving.md`](../../../../workflows/archiving.md). Owner: 017 (JRA Archive Officer / JRA档案官).
 
 ## Process
 

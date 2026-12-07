@@ -1,3 +1,9 @@
+## 2026-12-07 · 017 rename to JRA Archive Officer [017]
+
+- Rename 017 from "Device & Archive Officer / 设备与归档官" (live label "Mac & Archive Mac官") to **JRA Archive Officer / JRA档案官**, matching the current profile (017 JRA档案官 · 💻).
+- Update the role card, persona/mission headings, roster, team template, archiving skill, README map, and live-label copies in the token-factory and Dot/Grok handoffs.
+- Duties unchanged in substance; the public routine line now includes the Monday archive brief.
+
 ## 2026-11-17 · Token Factory 1.0 [codex]
 
 - Add auditable CHF API/GPU rental versus owned-compute scenario accounting and capacity checks.

@@ -66,7 +66,7 @@ flowchart TB
   B014["014 Track · Hackathon & Events / 赛事活动赛道"]
   B015["015 Track · QSC Supercomputing / QSC 超算中心赛道"]
   B016["016 Global Market Intelligence / 全球股市情报"]
-  B017["017 Device and Archive / 设备与归档"]
+  B017["017 JRA Archive Officer / JRA档案官"]
   B018["018 Track · Consumer App / 消费应用赛道"]
   B019["019 Track · Biotech / 生物科技赛道"]
   B020["020 Track · Solo Founder Lab / Solo Founder 项目赛道"]

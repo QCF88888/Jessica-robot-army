@@ -1,3 +1,9 @@
+## 017 · 2026-12-07 · 017 更名为 JRA Archive Officer / JRA档案官 [017]
+
+- **范围 / Scope:** 将 017 公开岗位名称由 Device & Archive Officer / 设备与归档官（live label：Mac & Archive Mac官）更新为 JRA Archive Officer / JRA档案官，与现行 profile「017 JRA档案官 · 💻」一致。涉及 roles/017.md、PERSONAS.md、MISSIONS.md、名册（scripts/build_roster.py 及生成的 ROSTER.md / roster.json）、teams/jra、README 岗位图、deployment/DOT_GROK_HANDOFF.md 与 token-factory 中的 live label。职责实质不变；公开例行补充每周一存档简报。
+- **依据 / Basis:** Jessica 2026-12-07 要求同步 GitHub 代码与 iCloud 文档中的新名称。
+- **状态 / Status:** 已更新公开仓库文档。j19-plusone 镜像未在本次推送。
+
 ## 010 · 2026-12-06 21:20 CET · 010 周报存档与清理规则 [010]
 
 - **范围 / Scope:** 仅更新 [roles/010.md](roles/010.md)：新增每周邮件周报产出，以及存档与清理规则（017 归档至 iCloud JRA 档案库/010_邮件管理员文档库；每 12 个月清理一次，保留最近 3 个月周报）。

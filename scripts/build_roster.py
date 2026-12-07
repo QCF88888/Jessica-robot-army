@@ -11,7 +11,7 @@ LIVE = {"000":"General Commander 总指挥官","001":"Chief of Staff 幕僚长",
 "004":"Chief Capital Officer 资本运营官","005":"Chief Governance Officer 治理官","006":"WDEO COO","007":"JJ FIT COO",
 "008":"QCF COO","009":"Media 媒体运营官","010":"Email 邮件管理员","011":"Competitor Watch 竞品监测","012":"Global Travel 全球旅行官",
 "013":"DRAGO project 项目官","014":"Euro Hack 筹备官","015":"Supercomputing Centre 超算中心筹备","016":"Market Intelligence 股市情报官",
-"017":"Mac & Archive Mac官","018":"Wish code","019":"Biotech 诺赛基因项目","020":"Neumann Solo Founder 项目官"}
+"017":"JRA Archive Officer / JRA档案官","018":"Wish code","019":"Biotech 诺赛基因项目","020":"Neumann Solo Founder 项目官"}
 # avatar descriptions documented in PERSONAS.md / MISSIONS.md; None = not described in repo
 AVATAR = {"000":"Photo of Elon Musk (retouched; Wikimedia Commons, CC BY-SA 3.0, see assets/CREDITS.md) / 马斯克照片头像（修图，维基共享资源 CC BY-SA 3.0，见 assets/CREDITS.md）","001":"Mounted sword-bearing knight / 骑马持剑骑士","002":"Superman-style hero / 超人式英雄",
 "003":"Joe Tsai-inspired figure / 蔡崇信式形象","004":"Investor figure (Ray Dalio-inspired) / 投资人形象",

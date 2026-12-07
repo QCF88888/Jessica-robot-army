@@ -207,7 +207,7 @@ Organise public global-market information into clear briefings. Provide informat
 **Symbol / 象征**  
 象征待定 / Symbol to be defined
 
-## 017 · Device & Archive Officer / 设备与归档官
+## 017 · JRA Archive Officer / JRA档案官
 
 **Mission / 使命**  
 Keep Jessica's documents orderly, findable and preserved. Maintain JRA's role archive and support healthy device storage.  

@@ -43,7 +43,7 @@ export function sensitivity(config){
   const c=validateConfig(config),max=Math.max(c.tasks*2,100);
   return Array.from({length:41},(_,i)=>{const tasks=max*i/40;const r=calculate({...c,tasks});return {tasks,...r.after};});
 }
-export const ROSTER=[['General Commander','总指挥官'],['Chief of Staff','幕僚长'],['Calendar','日程官'],['Finance','财务官'],['Capital operations','资本运营官'],['Governance','治理官'],['Education','移民与教育'],['Health-tech','健康科技'],['Foundation','公益基金'],['Social media','社媒运营'],['Email','邮件管理'],['Competitive intelligence','竞品监测'],['Travel','全球旅行'],['Sports','体育项目'],['Events','黑客松与赛事'],['Supercomputing','QSC 超算中心'],['Market intelligence','股市情报'],['Device & archive','设备与归档'],['Consumer apps','消费应用'],['Biotech','生物科技'],['Solo Founder Lab','Solo Founder 项目']].map(([en,zh],i)=>({id:String(i).padStart(3,'0'),en,zh}));
+export const ROSTER=[['General Commander','总指挥官'],['Chief of Staff','幕僚长'],['Calendar','日程官'],['Finance','财务官'],['Capital operations','资本运营官'],['Governance','治理官'],['Education','移民与教育'],['Health-tech','健康科技'],['Foundation','公益基金'],['Social media','社媒运营'],['Email','邮件管理'],['Competitive intelligence','竞品监测'],['Travel','全球旅行'],['Sports','体育项目'],['Events','黑客松与赛事'],['Supercomputing','QSC 超算中心'],['Market intelligence','股市情报'],['JRA Archive Officer','JRA档案官'],['Consumer apps','消费应用'],['Biotech','生物科技'],['Solo Founder Lab','Solo Founder 项目']].map(([en,zh],i)=>({id:String(i).padStart(3,'0'),en,zh}));
 export function validateEvent(raw){
   if(!raw || typeof raw!=='object') throw Error('Event must be an object');
   if(typeof raw.event_id!=='string'||!/^[\w.-]{1,100}$/.test(raw.event_id)) throw Error('Invalid event_id');
