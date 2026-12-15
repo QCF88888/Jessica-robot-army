@@ -1,3 +1,8 @@
+## 2026-12-15 · SSL & domain renewal governance [006]
+
+- Add governance/ssl-certificate-renewal.md: 5 sites + www, free certificates first, replacement deployed >= 7 days before expiry, Monday 09:00 Zurich weekly check (<= 14 days = act this week), Jessica confirms, no paid products, no revoke before the new cert is live; 2026-12-15 baseline. Tools in ssl/.
+- Add governance/domain-renewal.md: 5 operating domains, remind Jessica 14 days before expiry (weekly check flags <= 21 days), payment only after Jessica confirms; ledger domains/domain_registry.md and domains/domain_check.sh (RDAP + ledger fallback).
+
 ## 2026-12-07 · 017 rename to JRA Archive Officer [017]
 
 - Rename 017 from "Device & Archive Officer / 设备与归档官" (live label "Mac & Archive Mac官") to **JRA Archive Officer / JRA档案官**, matching the current profile (017 JRA档案官 · 💻).

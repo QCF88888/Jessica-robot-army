@@ -187,7 +187,7 @@ Good-first tasks (link checks, translations, a static role map, task-card templa
 - [Neumann Solo Founder Workbench rulebook / 工作台规则手册 V1.0](workbench/Neumann_Workbench_Rulebook_V1.0_20261111.md)
 - LinkedIn — **link pending bot 009 approval / 链接待 009 媒体运营官确认**. No profile URL or post is assumed.
 
-[Governance](governance/) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE)
+[Governance](governance/) · [SSL renewal](governance/ssl-certificate-renewal.md) · [Domain renewal](governance/domain-renewal.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE)
 
 **Published / 发布时间：** 2026-11-05 23:30 CET · Europe/Zurich · [000]。Public scope: bot positions, duties and workflows only; concrete project work stays private. 公开范围：仅岗位、职责与工作流，具体项目工作不开源。
 
